@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b16"><meta name="description" content="Acesse sua conta Revise.">
+<title>Revise — Entrar</title>
+<style>
+:root{color-scheme:dark;--bg:#080b16;--muted:#a6adc0;--line:rgba(255,255,255,.14);--accent:#a9b9ff}
+*{box-sizing:border-box}body{margin:0;min-height:100svh;background:var(--bg);color:#fff;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{min-height:100svh;position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(24px,5vw,64px);overflow:hidden}
+main:before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(7,10,21,.03) 0%,rgba(7,10,21,.18) 32%,rgba(7,10,21,.82) 66%,#080b16 100%),url("https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2000&q=90") center 38%/cover no-repeat;transform:scale(1.015)}
+main:after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 70% 30%,transparent 0%,rgba(4,7,18,.12) 58%,rgba(4,7,18,.42) 100%)}
+.content{width:min(100%,440px);margin:0 auto 0; padding-top:34vh}
+.brand{display:flex;align-items:center;gap:12px;margin-bottom:26px}.mark{width:38px;height:38px;border-radius:13px;background:linear-gradient(145deg,#c6d1ff,#687ee9);display:grid;place-items:center;color:#111a42;font-size:21px;font-weight:900;box-shadow:0 8px 30px #7188ff55}.brand-name{font-size:20px;font-weight:750;letter-spacing:-.7px}
+h1{font-size:clamp(30px,7vw,42px);line-height:1.08;letter-spacing:-1.7px;margin:0 0 10px;font-weight:720}.sub{margin:0 0 26px;color:#c2c8d8;font-size:14px}
+.actions{display:grid;gap:11px}.btn{width:100%;height:54px;border:1px solid transparent;border-radius:15px;display:flex;align-items:center;justify-content:center;gap:11px;font-size:15px;font-weight:650;cursor:pointer;transition:transform .16s,background .16s,border-color .16s;position:relative}.btn:active{transform:scale(.985)}.btn:focus-visible,.link:focus-visible{outline:3px solid #a9b9ff;outline-offset:3px}.apple{background:#fff;color:#101116}.google{background:#171c2c;color:#fff;border-color:var(--line)}.email{height:48px;background:transparent;color:#dce1f1;border-color:rgba(255,255,255,.2);font-weight:550}.btn:hover{filter:brightness(1.08)}.ico{width:20px;height:20px;display:inline-grid;place-items:center}.google .ico{background:#fff;border-radius:50%;color:#4285f4;font-weight:800;font-size:13px}.last{position:absolute;right:13px;top:-8px;font-size:10px;letter-spacing:.1px;color:#10172e;background:#c7d2ff;border-radius:99px;padding:4px 8px;font-weight:750;display:none}.google.is-last .last,.apple.is-last .last{display:block}
+.passkey{margin:15px auto 0;display:flex;align-items:center;gap:7px;border:0;background:none;color:#c2c9dc;font-size:12px;cursor:pointer;padding:8px}.passkey:hover{color:#fff}
+.legal{margin:22px 0 0;text-align:center;color:#838ba2;font-size:11px;line-height:1.7}.legal a{color:#c0c7dc;text-decoration:none}.legal a:hover{text-decoration:underline}
+.notice{min-height:18px;margin:12px 0 0;text-align:center;color:#c6ceeb;font-size:12px}
+.overlay{position:fixed;inset:0;background:#03050bcc;backdrop-filter:blur(12px);display:none;align-items:flex-end;justify-content:center;padding:18px;z-index:5}.overlay.open{display:flex}.modal{width:min(100%,440px);background:#111727;border:1px solid var(--line);border-radius:24px;padding:25px;box-shadow:0 24px 90px #0009;animation:rise .22s ease-out}.modal-head{display:flex;justify-content:space-between;align-items:center}.modal h2{font-size:22px;margin:0 0 8px;letter-spacing:-.6px}.modal p{color:var(--muted);font-size:13px;line-height:1.5;margin:0 0 20px}.close{background:#ffffff12;border:0;color:white;border-radius:50%;width:34px;height:34px;font-size:20px;cursor:pointer}.field{width:100%;height:52px;border-radius:13px;border:1px solid #39435a;background:#0b1020;color:#fff;padding:0 15px;font-size:15px;outline:none}.field:focus{border-color:#a9b9ff;box-shadow:0 0 0 3px #a9b9ff22}.send{margin-top:12px;background:#c4d0ff;color:#101832}.send:disabled{opacity:.6;cursor:wait}.modal .small{margin:13px 0 0;font-size:11px;color:#858fa9}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@media(min-width:760px){main{padding-bottom:54px}.content{margin-left:max(5vw,calc((100vw - 1120px)/2));margin-right:auto;padding-top:35vh}.overlay{align-items:center}}
+@media(max-height:700px){.content{padding-top:19vh}.brand{margin-bottom:17px}h1{font-size:32px}.sub{margin-bottom:17px}.btn{height:49px}.legal{margin-top:14px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="content" aria-labelledby="title">
+<div class="brand"><div class="mark" aria-hidden="true">R</div><span class="brand-name">Revise</span></div>
+<h1 id="title">Seu espaço.<br>Seu ritmo.</h1>
+<p class="sub">Entre para continuar de onde parou.</p>
+<div class="actions">
+<button class="btn apple" id="appleBtn" type="button"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M16.37 12.2c.02 2.16 1.9 2.88 1.92 2.89-.02.05-.3 1.03-.99 2.04-.6.88-1.22 1.75-2.2 1.77-.96.02-1.27-.57-2.37-.57s-1.45.55-2.35.59c-.94.04-1.65-.95-2.26-1.83-1.24-1.8-2.19-5.08-.91-7.3.64-1.1 1.78-1.8 3.02-1.82.94-.02 1.82.63 2.4.63.58 0 1.67-.78 2.82-.67.48.02 1.83.19 2.7 1.46-.07.04-1.61.94-1.59 2.81ZM14.52 5.8c.5-.6.83-1.43.74-2.26-.72.03-1.59.48-2.1 1.08-.46.53-.86 1.37-.75 2.18.8.06 1.61-.4 2.11-1Z"/></svg></span>Continuar com Apple<span class="last">Último login</span></button>
+<button class="btn google" id="googleBtn" type="button"><span class="ico" aria-hidden="true">G</span>Continuar com Google<span class="last">Último login</span></button>
+<button class="btn email" id="emailBtn" type="button">Continuar com e-mail</button>
+</div>
+<button class="passkey" id="passkeyBtn" type="button"><span aria-hidden="true">⌁</span> Entrar com biometria / Passkey</button>
+<p class="notice" id="notice" role="status" aria-live="polite"></p>
+<footer class="legal"><a href="#" id="termsLink">Termos de Uso</a><span aria-hidden="true"> · </span><a href="#" id="privacyLink">Política de Privacidade</a></footer>
+</section>
+</main>
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+<section class="modal">
+<div class="modal-head"><div><h2 id="modalTitle">Entre com seu e-mail</h2></div><button class="close" id="closeModal" aria-label="Fechar">×</button></div>
+<p>Vamos enviar um link seguro para você acessar sua conta, sem precisar de senha.</p>
+<form id="emailForm"><label for="email" class="sr-only">Seu e-mail</label><input class="field" id="email" name="email" type="email" placeholder="voce@exemplo.com" autocomplete="email" required><button class="btn send" id="sendBtn" type="submit">Enviar link de acesso</button></form>
+<p class="small" id="formStatus" role="status" aria-live="polite">O envio do link será ativado quando o serviço de autenticação estiver conectado.</p>
+</section>
+</div>
+<script>
+const $=id=>document.getElementById(id), notice=$('notice'), overlay=$('overlay');
+const last=localStorage.getItem('revise-last-login');
+if(last==='apple')$('appleBtn').classList.add('is-last');
+if(last==='google')$('googleBtn').classList.add('is-last');
+function showNotice(message){notice.textContent=message}
+function openModal() {overlay.classList.add('open');$('formStatus').textContent='O envio do link será ativado quando o serviço de autenticação estiver conectado.';setTimeout(()=>$('email').focus(),80)}
+function closeModal(){overlay.classList.remove('open')}
+$('emailBtn').addEventListener('click',openModal);$('closeModal').addEventListener('click',closeModal);
+overlay.addEventListener('click',e=>{if(e.target===overlay)closeModal()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+$('appleBtn').addEventListener('click',()=>showNotice('O acesso com Apple precisa ser conectado ao provedor de autenticação do Revise.'));
+$('googleBtn').addEventListener('click',()=>showNotice('O acesso com Google precisa ser conectado ao provedor de autenticação do Revise.'));
+$('passkeyBtn').addEventListener('click',()=>showNotice('Passkeys e biometria serão ativadas após a configuração da autenticação.'));
+$('emailForm').addEventListener('submit',e=>{e.preventDefault();if(!$('email').reportValidity())return;$('formStatus').textContent='A interface está pronta. Conecte um serviço de autenticação para enviar o link para '+$('email').value+'.';});
+$('termsLink').addEventListener('click',e=>{e.preventDefault();showNotice('Adicione aqui o endereço público dos Termos de Uso.');});
+$('privacyLink').addEventListener('click',e=>{e.preventDefault();showNotice('Adicione aqui o endereço público da Política de Privacidade.');});
+</script>
+</body></html>
