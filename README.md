@@ -1,20 +1,32 @@
-# Revise — tela de acesso
+# Revise
 
-Primeira implementação da tela de login responsiva do Revise.
+Interface inicial de acesso do Revise, construída em HTML, CSS e JavaScript puro. A experiência é responsiva e apresenta opções de entrada com Apple, Google, e-mail e Passkey.
 
-## O que está incluído
-- Layout mobile-first em tela cheia, com arte de fundo e degradê escuro.
-- Ações principais para Apple e Google.
-- Acesso por e-mail em modal, sem formulário exposto na tela inicial.
-- Atalho para biometria/Passkey.
-- Selo dinâmico de último método usado (armazenado localmente quando a autenticação for integrada).
-- Estados acessíveis para mensagens e modal, foco visível e suporte a movimento reduzido.
+> **Importante:** esta versão é somente a interface. A autenticação ainda não está conectada: os botões exibem mensagens informativas, e nenhum login, envio de link/OTP ou cadastro é realizado.
 
-## Estado da autenticação
-Esta entrega implementa a interface e as interações de apresentação. **Ainda não autentica usuários nem envia OTP/magic link**: o repositório estava vazio e não contém backend, chaves OAuth, URLs de callback ou serviço de autenticação. Os botões informam isso de forma clara, sem simular um login bem-sucedido.
+## Funcionalidades da interface
 
-## Próxima integração
-Conectar um provedor de autenticação (por exemplo, Supabase ou Firebase), configurar OAuth Apple/Google, e-mail OTP e WebAuthn/Passkeys. Depois, persistir o último método de login somente após uma autenticação confirmada. Substituir também os links temporários de Termos e Privacidade pelas páginas oficiais do projeto.
+- Layout responsivo com abordagem mobile-first.
+- Opções visuais de acesso com Apple, Google, e-mail e biometria/Passkey.
+- Modal de e-mail com validação do campo.
+- Indicação local do último método de acesso selecionado, preparada para uma futura integração.
+- Estados acessíveis para mensagens e modal, foco visível e suporte à preferência por movimento reduzido.
 
 ## Executar localmente
-Abra `index.html` no navegador. A imagem de fundo é carregada de Unsplash e requer internet.
+
+Abra `index.html` diretamente em um navegador. A imagem de fundo é carregada do Unsplash, portanto requer conexão com a internet.
+
+## Próxima etapa: autenticação
+
+Para permitir acesso real, será necessário integrar um provedor de autenticação e configurar as credenciais e URLs de retorno apropriadas. A integração poderá incluir:
+
+- OAuth com Apple e Google;
+- autenticação por e-mail (OTP ou magic link);
+- WebAuthn/Passkeys;
+- armazenamento seguro da sessão e tratamento de erros.
+
+Nenhuma credencial ou configuração de backend está incluída neste repositório. Não coloque segredos de autenticação no código do navegador; use as variáveis de ambiente e as configurações seguras recomendadas pelo provedor escolhido.
+
+## Estado do projeto
+
+Este repositório contém a primeira implementação da tela de acesso e suas interações de apresentação. A autenticação real e o backend ainda precisam ser implementados.
