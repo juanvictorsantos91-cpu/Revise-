@@ -1,20 +1,28 @@
-# Revise — tela de acesso
+# Revise
 
-Primeira implementação da tela de login responsiva do Revise.
+Plataforma educacional independente em planejamento e desenvolvimento.
 
-## O que está incluído
-- Layout mobile-first em tela cheia, com arte de fundo e degradê escuro.
-- Ações principais para Apple e Google.
-- Acesso por e-mail em modal, sem formulário exposto na tela inicial.
-- Atalho para biometria/Passkey.
-- Selo dinâmico de último método usado (armazenado localmente quando a autenticação for integrada).
-- Estados acessíveis para mensagens e modal, foco visível e suporte a movimento reduzido.
+Esta branch contém a documentação de fundação do produto. Para consultar os requisitos, decisões e plano técnico, comece pelo [Índice da documentação](INDICE_DOCUMENTACAO.md).
 
-## Estado da autenticação
-Esta entrega implementa a interface e as interações de apresentação. **Ainda não autentica usuários nem envia OTP/magic link**: o repositório estava vazio e não contém backend, chaves OAuth, URLs de callback ou serviço de autenticação. Os botões informam isso de forma clara, sem simular um login bem-sucedido.
+## Documentação do projeto
+- [Documento Mestre](DOCUMENTO_MESTRE.md)
+- [Roadmap](ROADMAP.md)
+- [Arquitetura Técnica](ARQUITETURA.md)
+- [Diretrizes Visuais](DIRETRIZES_VISUAIS.md)
+- [Registro de Decisões](REGISTRO_DE_DECISOES.md)
 
-## Próxima integração
-Conectar um provedor de autenticação (por exemplo, Supabase ou Firebase), configurar OAuth Apple/Google, e-mail OTP e WebAuthn/Passkeys. Depois, persistir o último método de login somente após uma autenticação confirmada. Substituir também os links temporários de Termos e Privacidade pelas páginas oficiais do projeto.
+## Estado atual do código
+A auditoria inicial identificou uma tela de login responsiva em index.html. Ela representa a interface visual inicial, mas não realiza autenticação real. Backend, banco de dados, integração OAuth e módulos educacionais ainda não foram implementados no código auditado.
 
-## Executar localmente
-Abra `index.html` no navegador. A imagem de fundo é carregada de Unsplash e requer internet.
+## Direção técnica atual
+- Preferência de backend e banco: Supabase / PostgreSQL.
+- Prioridade: equilíbrio entre custo, simplicidade, segurança e crescimento.
+- React + TypeScript + Vite são a stack de frontend recomendada, ainda sujeita à validação.
+- A contratação e configuração da infraestrutura de produção ficam para uma das últimas etapas.
+- Não há serviço de produção declarado como contratado ou configurado.
+
+## Executar a tela de login atual
+Abra index.html no navegador. A imagem de fundo depende de conexão com a internet.
+
+## Importante
+Esta branch é documental e está separada da main. Os itens descritos nos documentos são requisitos, decisões ou propostas; não devem ser tratados como funcionalidades implementadas ou testadas sem evidência no código.
