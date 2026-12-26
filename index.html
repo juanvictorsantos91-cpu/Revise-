@@ -1,69 +1,255 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#080b16"><meta name="description" content="Acesse sua conta Revise.">
-<title>Revise — Entrar</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10172e">
+<meta name="description" content="Revise — plataforma educacional independente para aprender, revisar e evoluir no seu ritmo.">
+<title>Revise — Seu espaço. Seu ritmo.</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2310172e'/%3E%3Ctext x='32' y='44' font-family='sans-serif' font-size='36' font-weight='900' text-anchor='middle' fill='%23f5c86b'%3ER%3C/text%3E%3C/svg%3E">
 <style>
-:root{color-scheme:dark;--bg:#080b16;--muted:#a6adc0;--line:rgba(255,255,255,.14);--accent:#a9b9ff}
-*{box-sizing:border-box}body{margin:0;min-height:100svh;background:var(--bg);color:#fff;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-main{min-height:100svh;position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(24px,5vw,64px);overflow:hidden}
-main:before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(7,10,21,.03) 0%,rgba(7,10,21,.18) 32%,rgba(7,10,21,.82) 66%,#080b16 100%),url("https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2000&q=90") center 38%/cover no-repeat;transform:scale(1.015)}
-main:after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 70% 30%,transparent 0%,rgba(4,7,18,.12) 58%,rgba(4,7,18,.42) 100%)}
-.content{width:min(100%,440px);margin:0 auto 0; padding-top:34vh}
-.brand{display:flex;align-items:center;gap:12px;margin-bottom:26px}.mark{width:38px;height:38px;border-radius:13px;background:linear-gradient(145deg,#c6d1ff,#687ee9);display:grid;place-items:center;color:#111a42;font-size:21px;font-weight:900;box-shadow:0 8px 30px #7188ff55}.brand-name{font-size:20px;font-weight:750;letter-spacing:-.7px}
-h1{font-size:clamp(30px,7vw,42px);line-height:1.08;letter-spacing:-1.7px;margin:0 0 10px;font-weight:720}.sub{margin:0 0 26px;color:#c2c8d8;font-size:14px}
-.actions{display:grid;gap:11px}.btn{width:100%;height:54px;border:1px solid transparent;border-radius:15px;display:flex;align-items:center;justify-content:center;gap:11px;font-size:15px;font-weight:650;cursor:pointer;transition:transform .16s,background .16s,border-color .16s;position:relative}.btn:active{transform:scale(.985)}.btn:focus-visible,.link:focus-visible{outline:3px solid #a9b9ff;outline-offset:3px}.apple{background:#fff;color:#101116}.google{background:#171c2c;color:#fff;border-color:var(--line)}.email{height:48px;background:transparent;color:#dce1f1;border-color:rgba(255,255,255,.2);font-weight:550}.btn:hover{filter:brightness(1.08)}.ico{width:20px;height:20px;display:inline-grid;place-items:center}.google .ico{background:#fff;border-radius:50%;color:#4285f4;font-weight:800;font-size:13px}.last{position:absolute;right:13px;top:-8px;font-size:10px;letter-spacing:.1px;color:#10172e;background:#c7d2ff;border-radius:99px;padding:4px 8px;font-weight:750;display:none}.google.is-last .last,.apple.is-last .last{display:block}
-.passkey{margin:15px auto 0;display:flex;align-items:center;gap:7px;border:0;background:none;color:#c2c9dc;font-size:12px;cursor:pointer;padding:8px}.passkey:hover{color:#fff}
-.legal{margin:22px 0 0;text-align:center;color:#838ba2;font-size:11px;line-height:1.7}.legal a{color:#c0c7dc;text-decoration:none}.legal a:hover{text-decoration:underline}
-.notice{min-height:18px;margin:12px 0 0;text-align:center;color:#c6ceeb;font-size:12px}
-.overlay{position:fixed;inset:0;background:#03050bcc;backdrop-filter:blur(12px);display:none;align-items:flex-end;justify-content:center;padding:18px;z-index:5}.overlay.open{display:flex}.modal{width:min(100%,440px);background:#111727;border:1px solid var(--line);border-radius:24px;padding:25px;box-shadow:0 24px 90px #0009;animation:rise .22s ease-out}.modal-head{display:flex;justify-content:space-between;align-items:center}.modal h2{font-size:22px;margin:0 0 8px;letter-spacing:-.6px}.modal p{color:var(--muted);font-size:13px;line-height:1.5;margin:0 0 20px}.close{background:#ffffff12;border:0;color:white;border-radius:50%;width:34px;height:34px;font-size:20px;cursor:pointer}.field{width:100%;height:52px;border-radius:13px;border:1px solid #39435a;background:#0b1020;color:#fff;padding:0 15px;font-size:15px;outline:none}.field:focus{border-color:#a9b9ff;box-shadow:0 0 0 3px #a9b9ff22}.send{margin-top:12px;background:#c4d0ff;color:#101832}.send:disabled{opacity:.6;cursor:wait}.modal .small{margin:13px 0 0;font-size:11px;color:#858fa9}
-@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
-@media(min-width:760px){main{padding-bottom:54px}.content{margin-left:max(5vw,calc((100vw - 1120px)/2));margin-right:auto;padding-top:35vh}.overlay{align-items:center}}
-@media(max-height:700px){.content{padding-top:19vh}.brand{margin-bottom:17px}h1{font-size:32px}.sub{margin-bottom:17px}.btn{height:49px}.legal{margin-top:14px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+:root{
+  --ink:#10172e; --ink-2:#2a3352; --paper:#f7f8fa; --white:#fff;
+  --muted:#5b6378; --line:#dde1ec; --accent:#3b4fd8; --amber:#f5c86b; --amber-ink:#7a5410;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 40px);margin:0 auto}
+header{position:sticky;top:0;background:rgba(247,248,250,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);z-index:5}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:19px;letter-spacing:-.4px;text-decoration:none}
+.mark{width:36px;height:36px;border-radius:11px;background:var(--ink);color:var(--amber);
+  display:grid;place-items:center;font-weight:900}
+.nav-links{display:flex;gap:26px;font-size:14px;font-weight:600}
+.nav-links a{text-decoration:none;color:var(--ink-2)}
+.nav-links a:hover{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:13px;
+  padding:13px 24px;font-weight:700;text-decoration:none;border:1px solid transparent;cursor:pointer;font-size:15px}
+.btn.primary{background:var(--ink);color:#fff}
+.btn.primary:hover{background:var(--accent)}
+.btn.ghost{background:transparent;border-color:var(--line);color:var(--ink)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.hero{padding:72px 0 64px;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.eyebrow{margin:0 0 16px;color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+h1{margin:0 0 20px;font-size:clamp(42px,6.5vw,72px);line-height:1.02;letter-spacing:-2.4px;font-weight:800}
+h1 .hl{box-shadow:inset 0 -.32em 0 var(--amber)}
+.lead{margin:0 0 30px;font-size:18px;color:var(--muted);max-width:34em}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-note{margin:18px 0 0;font-size:13px;color:var(--muted)}
+.demo{background:var(--ink);color:#fff;border-radius:24px;padding:30px}
+.demo p{margin:0 0 18px;color:#c6cce0;font-size:14px}
+.demo h2{margin:0 0 6px;font-size:22px;letter-spacing:-.5px}
+.flash{width:100%;min-height:210px;border:1px solid #39436b;border-radius:18px;background:#171f3d;color:#fff;
+  cursor:pointer;padding:28px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;font:inherit}
+.flash small{color:var(--amber);font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:11px}
+.flash strong{font-size:clamp(20px,3vw,26px);line-height:1.35}
+.flash span{color:#9aa3c0;font-size:12px}
+.grade{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px}
+.grade button{border:1px solid #39436b;background:transparent;color:#dbe1f2;border-radius:11px;
+  padding:10px 4px;font-weight:650;cursor:pointer;font-size:13px}
+.grade button:hover{border-color:var(--amber);color:var(--amber)}
+.demo-result{min-height:22px;margin:14px 0 0!important;color:var(--amber)!important;font-weight:650}
+section{padding:64px 0}
+section.alt{background:var(--white);border-block:1px solid var(--line)}
+h2.title{margin:0 0 14px;font-size:clamp(30px,4.5vw,44px);letter-spacing:-1.4px;line-height:1.1}
+.sub{margin:0 0 40px;color:var(--muted);font-size:17px;max-width:42em}
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:64px 1fr 1.4fr;gap:24px;padding:26px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.row .num{font-weight:800;color:var(--accent);font-size:14px}
+.row h3{margin:0;font-size:20px;letter-spacing:-.4px}
+.row p{margin:0;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.split h3{margin:0 0 10px;font-size:22px;letter-spacing:-.5px}
+.split p{margin:0;color:var(--muted)}
+.tag{display:inline-block;background:#fdf0d3;color:var(--amber-ink);border-radius:99px;
+  padding:4px 12px;font-size:12px;font-weight:750;margin-bottom:14px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.step{border-top:3px solid var(--ink);padding-top:18px}
+.step h3{margin:0 0 8px;font-size:18px}
+.step p{margin:0;color:var(--muted);font-size:15px}
+.status{background:var(--ink);color:#fff;border-radius:24px;padding:40px}
+.status h2{margin:0 0 12px;font-size:clamp(26px,4vw,36px);letter-spacing:-1px}
+.status p{margin:0 0 26px;color:#c6cce0;max-width:44em}
+.phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:22px}
+.phase{border-top:1px solid #39436b;padding-top:14px}
+.phase strong{display:block;margin-bottom:5px}
+.phase span{color:#9aa3c0;font-size:13px}
+.phase.now strong{color:var(--amber)}
+footer{padding:40px 0 56px;color:var(--muted);font-size:14px}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:28px}
+@media(max-width:860px){
+  .hero,.split{grid-template-columns:1fr;gap:36px}
+  .steps{grid-template-columns:1fr}
+  .row{grid-template-columns:40px 1fr}
+  .row p{grid-column:2}
+  .nav-links{display:none}
+  .grade{grid-template-columns:repeat(2,1fr)}
+  section{padding:48px 0}.hero{padding:48px 0}
+  .status{padding:28px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#"><span class="mark" aria-hidden="true">R</span>Revise</a>
+    <nav class="nav-links" aria-label="Seções">
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#recursos">Recursos</a>
+      <a href="#redacao">Redação</a>
+      <a href="#status">Status</a>
+    </nav>
+    <a class="btn primary" href="#status" style="padding:10px 18px">Em construção</a>
+  </div>
+</header>
+
 <main>
-<section class="content" aria-labelledby="title">
-<div class="brand"><div class="mark" aria-hidden="true">R</div><span class="brand-name">Revise</span></div>
-<h1 id="title">Seu espaço.<br>Seu ritmo.</h1>
-<p class="sub">Entre para continuar de onde parou.</p>
-<div class="actions">
-<button class="btn apple" id="appleBtn" type="button"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M16.37 12.2c.02 2.16 1.9 2.88 1.92 2.89-.02.05-.3 1.03-.99 2.04-.6.88-1.22 1.75-2.2 1.77-.96.02-1.27-.57-2.37-.57s-1.45.55-2.35.59c-.94.04-1.65-.95-2.26-1.83-1.24-1.8-2.19-5.08-.91-7.3.64-1.1 1.78-1.8 3.02-1.82.94-.02 1.82.63 2.4.63.58 0 1.67-.78 2.82-.67.48.02 1.83.19 2.7 1.46-.07.04-1.61.94-1.59 2.81ZM14.52 5.8c.5-.6.83-1.43.74-2.26-.72.03-1.59.48-2.1 1.08-.46.53-.86 1.37-.75 2.18.8.06 1.61-.4 2.11-1Z"/></svg></span>Continuar com Apple<span class="last">Último login</span></button>
-<button class="btn google" id="googleBtn" type="button"><span class="ico" aria-hidden="true">G</span>Continuar com Google<span class="last">Último login</span></button>
-<button class="btn email" id="emailBtn" type="button">Continuar com e-mail</button>
-</div>
-<button class="passkey" id="passkeyBtn" type="button"><span aria-hidden="true">⌁</span> Entrar com biometria / Passkey</button>
-<p class="notice" id="notice" role="status" aria-live="polite"></p>
-<footer class="legal"><a href="#" id="termsLink">Termos de Uso</a><span aria-hidden="true"> · </span><a href="#" id="privacyLink">Política de Privacidade</a></footer>
-</section>
+  <div class="wrap hero">
+    <div>
+      <p class="eyebrow">Plataforma educacional independente</p>
+      <h1>Seu espaço.<br><span class="hl">Seu ritmo.</span></h1>
+      <p class="lead">O Revise ajuda você a aprender, revisar e evoluir com aprendizagem
+        adaptativa, exercícios com explicação, flashcards no momento certo e ferramentas
+        de redação — sem depender de escola ou instituição.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#como-funciona">Conhecer o Revise</a>
+        <a class="btn ghost" href="#recursos">Ver os recursos</a>
+      </div>
+      <p class="hero-note">Projeto em desenvolvimento. Esta página apresenta o que está sendo construído — sem promessas de funcionalidades que ainda não existem.</p>
+    </div>
+
+    <div class="demo" aria-label="Demonstração de flashcard">
+      <h2>Revisar no momento certo</h2>
+      <p>É assim que um flashcard do Revise funciona. Toque no cartão:</p>
+      <button class="flash" id="flash" type="button">
+        <small id="flashLabel">Pergunta</small>
+        <strong id="flashText">Por que revisar um pouco todo dia funciona melhor do que estudar tudo na véspera?</strong>
+        <span id="flashHint">Toque para ver a resposta</span>
+      </button>
+      <div class="grade" id="grade" hidden>
+        <button type="button" data-msg="Sem problema: esse cartão voltaria em 10 minutos.">De novo</button>
+        <button type="button" data-msg="Ele voltaria amanhã, para reforçar.">Difícil</button>
+        <button type="button" data-msg="Boa! Próxima revisão em alguns dias.">Bom</button>
+        <button type="button" data-msg="Dominado: ele só volta daqui a vários dias.">Fácil</button>
+      </div>
+      <p class="demo-result" id="demoResult" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <section class="alt" id="como-funciona">
+    <div class="wrap">
+      <h2 class="title">Estudar com direção,<br>sem pressão excessiva</h2>
+      <p class="sub">O Revise observa seus acertos, erros e o que você está prestes a esquecer
+        para recomendar o próximo passo — e sempre explica por que aquela atividade foi recomendada.</p>
+      <div class="steps">
+        <div class="step"><h3>1. Você pratica</h3>
+          <p>Questões por disciplina e assunto, com correção e explicação — não só “certo” ou “errado”.</p></div>
+        <div class="step"><h3>2. O Revise se adapta</h3>
+          <p>Dificuldade, revisões e reforços se ajustam ao seu desempenho e à sua retenção ao longo do tempo.</p></div>
+        <div class="step"><h3>3. Você evolui no seu ritmo</h3>
+          <p>Meta diária personalizável, sequência de dias e histórico de evolução que incentivam, sem punir.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="recursos">
+    <div class="wrap">
+      <h2 class="title">O que o Revise reúne</h2>
+      <p class="sub">Um único produto, pensado para estudantes — com área própria para professores verificados.</p>
+      <div class="rows">
+        <div class="row"><span class="num">01</span><h3>Aprendizagem adaptativa</h3>
+          <p>Banco de questões, caderno de erros, simulados (incluindo ENEM) e revisões recomendadas a partir do seu desempenho.</p></div>
+        <div class="row"><span class="num">02</span><h3>Flashcards com repetição espaçada</h3>
+          <p>Cartões que voltam pouco antes de você esquecer. Acertando, o intervalo cresce; errando, ele retorna logo.</p></div>
+        <div class="row"><span class="num">03</span><h3>Redação</h3>
+          <p>Um laboratório livre para praticar e reescrever, e uma avaliação separada, com nota estimada pelas competências do ENEM.</p></div>
+        <div class="row"><span class="num">04</span><h3>Gamificação justa</h3>
+          <p>XP, Ranked Points e Tokens são sistemas separados: anúncio nenhum compra posição no ranking.</p></div>
+        <div class="row"><span class="num">05</span><h3>Funciona offline</h3>
+          <p>Aplicativo web instalável: baixe os conteúdos que quiser, estude sem internet e sincronize quando conectar.</p></div>
+        <div class="row"><span class="num">06</span><h3>Privacidade por padrão</h3>
+          <p>Nome civil e dados sensíveis fora das áreas públicas, proteções proporcionais à idade e atenção à LGPD desde o desenho.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="redacao">
+    <div class="wrap">
+      <h2 class="title">Redação, em dois espaços</h2>
+      <p class="sub">Praticar e ser avaliado são coisas diferentes. No Revise, elas ficam separadas de propósito.</p>
+      <div class="split">
+        <div>
+          <span class="tag">Para praticar</span>
+          <h3>Laboratório de Redação</h3>
+          <p>Espaço livre para escrever, receber orientações de gramática, estrutura e argumentação,
+            e reescrever quantas vezes quiser — sem consumir suas avaliações da semana.</p>
+        </div>
+        <div>
+          <span class="tag">Para medir</span>
+          <h3>Avaliação de Redação</h3>
+          <p>Até 5 redações por semana avaliadas pela IA nas cinco competências do ENEM, com nota
+            estimada e comentários. Se uma tirar nota máxima, ela é encaminhada a um professor
+            verificado para avaliação humana.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="status">
+    <div class="wrap">
+      <div class="status">
+        <h2>Onde o Revise está hoje</h2>
+        <p>Com transparência: o Revise está em construção. A fundação do produto — visão,
+          arquitetura, diretrizes visuais e roadmap — já está documentada, a tela de acesso
+          existe como protótipo e um primeiro protótipo de flashcards com repetição espaçada
+          já funciona localmente. Autenticação, banco de questões e os demais recursos ainda
+          serão construídos, fase a fase.</p>
+        <div class="phases">
+          <div class="phase"><strong>Fundação</strong><span>Documentação e decisões do produto</span></div>
+          <div class="phase now"><strong>Agora</strong><span>Protótipos de interface e de revisão espaçada</span></div>
+          <div class="phase"><strong>Depois</strong><span>Dados, aprendizagem adaptativa e offline</span></div>
+          <div class="phase"><strong>Então</strong><span>Gamificação, redação e professores</span></div>
+          <div class="phase"><strong>Por fim</strong><span>Segurança, qualidade e lançamento</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
-<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-<section class="modal">
-<div class="modal-head"><div><h2 id="modalTitle">Entre com seu e-mail</h2></div><button class="close" id="closeModal" aria-label="Fechar">×</button></div>
-<p>Vamos enviar um link seguro para você acessar sua conta, sem precisar de senha.</p>
-<form id="emailForm"><label for="email" class="sr-only">Seu e-mail</label><input class="field" id="email" name="email" type="email" placeholder="voce@exemplo.com" autocomplete="email" required><button class="btn send" id="sendBtn" type="submit">Enviar link de acesso</button></form>
-<p class="small" id="formStatus" role="status" aria-live="polite">O envio do link será ativado quando o serviço de autenticação estiver conectado.</p>
-</section>
-</div>
+
+<footer>
+  <div class="wrap foot">
+    <span><strong>Revise</strong> — plataforma educacional independente, em desenvolvimento.</span>
+    <span>Feito para estudantes aprenderem no próprio ritmo.</span>
+  </div>
+</footer>
+
 <script>
-const $=id=>document.getElementById(id), notice=$('notice'), overlay=$('overlay');
-const last=localStorage.getItem('revise-last-login');
-if(last==='apple')$('appleBtn').classList.add('is-last');
-if(last==='google')$('googleBtn').classList.add('is-last');
-function showNotice(message){notice.textContent=message}
-function openModal() {overlay.classList.add('open');$('formStatus').textContent='O envio do link será ativado quando o serviço de autenticação estiver conectado.';setTimeout(()=>$('email').focus(),80)}
-function closeModal(){overlay.classList.remove('open')}
-$('emailBtn').addEventListener('click',openModal);$('closeModal').addEventListener('click',closeModal);
-overlay.addEventListener('click',e=>{if(e.target===overlay)closeModal()});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
-$('appleBtn').addEventListener('click',()=>showNotice('O acesso com Apple precisa ser conectado ao provedor de autenticação do Revise.'));
-$('googleBtn').addEventListener('click',()=>showNotice('O acesso com Google precisa ser conectado ao provedor de autenticação do Revise.'));
-$('passkeyBtn').addEventListener('click',()=>showNotice('Passkeys e biometria serão ativadas após a configuração da autenticação.'));
-$('emailForm').addEventListener('submit',e=>{e.preventDefault();if(!$('email').reportValidity())return;$('formStatus').textContent='A interface está pronta. Conecte um serviço de autenticação para enviar o link para '+$('email').value+'.';});
-$('termsLink').addEventListener('click',e=>{e.preventDefault();showNotice('Adicione aqui o endereço público dos Termos de Uso.');});
-$('privacyLink').addEventListener('click',e=>{e.preventDefault();showNotice('Adicione aqui o endereço público da Política de Privacidade.');});
+const flash = document.getElementById('flash');
+const label = document.getElementById('flashLabel');
+const text = document.getElementById('flashText');
+const hint = document.getElementById('flashHint');
+const grade = document.getElementById('grade');
+const result = document.getElementById('demoResult');
+let flipped = false;
+flash.addEventListener('click', () => {
+  flipped = !flipped;
+  label.textContent = flipped ? 'Resposta' : 'Pergunta';
+  text.textContent = flipped
+    ? 'Porque a memória se fortalece quando você relembra algo pouco antes de esquecer — é o princípio da repetição espaçada.'
+    : 'Por que revisar um pouco todo dia funciona melhor do que estudar tudo na véspera?';
+  hint.textContent = flipped ? 'Como foi lembrar disso?' : 'Toque para ver a resposta';
+  grade.hidden = !flipped;
+  if (!flipped) result.textContent = '';
+});
+grade.addEventListener('click', (e) => {
+  const btn = e.target.closest('button[data-msg]');
+  if (btn) result.textContent = btn.dataset.msg;
+});
 </script>
-</body></html>
+</body>
+</html>
