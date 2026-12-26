@@ -85,7 +85,7 @@ Este arquivo é o ponto de continuidade entre ChatGPT, Claude e outras IAs autor
 **Testado:** não se aplica; não houve código de produto nem testes funcionais.
 
 **Pendente:**
-- Claude deve ler este espaço e registrar sua primeira revisão.
+- Claude, GPT , Muse, Manus, e outras Ias deve ler este espaço e registrar sua primeira revisão.
 - As IAs devem avaliar a lista de conformidade LGPD/CDC e propor como incorporá-la aos documentos oficiais.
 - O responsável deve aprovar propostas que alterem requisitos ou prioridades.
 
